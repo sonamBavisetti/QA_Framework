@@ -44,13 +44,11 @@ public class CucumberHooks {
 					"[-] Please set exection type[Web_UI or Mobile_UI or API] value in cucumberhooks class line number 21");
 		}
 
-		/**
-		 * ReportManager.createAPI_Node(scenario.getName()); String str_Features =
-		 * scenario.getId().split(";")[0]; String[] str_arryFeature =
-		 * str_Features.split("features/"); System.out.println(str_arryFeature);
-		 * String[] str_Feature = str_arryFeature[1].split(".feature"); featureFileName
-		 * = str_Feature[0]; System.out.println(str_Feature[0]);
-		 **/
+		ReportManager.createAPI_Node(scenario.getName()); String str_Features =
+		  scenario.getId().split(";")[0]; String[] str_arryFeature =
+		 str_Features.split("features/"); System.out.println(str_arryFeature);
+		  String[] str_Feature = str_arryFeature[1].split(".feature"); featureFileName
+		  = str_Feature[0]; System.out.println(str_Feature[0]);
 	}
 
 	@After
